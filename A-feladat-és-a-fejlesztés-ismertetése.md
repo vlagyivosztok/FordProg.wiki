@@ -1,5 +1,5 @@
 ## Az ötlet
-Munkahelyi feladatból indult az ötlet. Több feladat kapcsán már két nyelven is implementáltam feladatspecifikus megoldást ilyen példára. Az ötlet az volt, hogy továbbfejlesztem és általánosítom a már meglévő megoldási elvet.
+Munkahelyi feladatból indult az ötlet. Több feladat kapcsán már két nyelven is implementáltam hasonló, feladatspecifikus megoldást. Az ötlet az volt, hogy továbbfejlesztem és általánosítom a már meglévő megoldási elvet.
 A feladatspecifikus megoldás csak az adott, pontosan definiált részeket válogatta ki egy szöveges állományból. A továbbfejlesztés és általánosítás azt jelenti, hogy előre meghatározott parancsokkal és azok argumentumaival tetszőleges állomány tetszőleges (lehetséges) kiválasztható részleteit lehet kiválogatni.
 A fejlesztés kezdetén körvonalazódtak a következő funkciók.
 * A szöveg hátralevő részében keresés case sensitive, case insensitive kereséssel vagy regex kódokkal.
