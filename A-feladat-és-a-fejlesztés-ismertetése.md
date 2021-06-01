@@ -13,7 +13,7 @@ A fejlesztés kezdetén körvonalazódtak a következő funkciók.
 * Kiegészítő jelleggel egy soremelést is be lehet illeszteni egy paranccsal, ami által a kimenet jobban formázhatóvá válik.
 
 ## A fő funkciók
-A megvalósítás Powershell-ben történt. Itt könnyen megoldható, hogy az adott kód önálló programként fut, esetleg egy külső kódból modulként meghívható.
+A megvalósítás Powershell-ben történt. Itt könnyen megoldható, hogy az adott kód önálló programként fut, esetleg egy másik kódból modulként meghívható.
 A három fő funkcionális egység a következő.
 * Az átadott parancssztring beolvasása egy adatszerkezetbe és közben alapvető szintaktikai ellenőrzés. Ez az előírt argumentumok meglétét vizsgálja és típusát, ahol lehetséges és / vagy értelmes.
 * A következő egység az adatszerkezetből beparzolja az utasításokat egy másik, a végrehajtást is vezérlő adatszerkezetbe, ahol az egymásba vannak ágyazás is le van képezve.
