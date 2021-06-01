@@ -9,7 +9,7 @@ A fejlesztés kezdetén körvonalazódtak a következő funkciók.
 * A szakasz keresési eljárását lehet többszörözni darabszámmal vagy végfeltétellel.
 * A megtalált szakaszok a kimenetre (egy változóba) kerülnek.
 * A többszörözésen belül több egymás utáni kiválasztás is lehetséges. Ez a két szint létezik. Többszörözés nélküli szekvencia üres menettel és / vagy kiválasztásokkal vagy egy többszöröző keretbe foglalt hasonló szekvencia többszörözve. 
-* Tetszés szerint egyes szakaszt vagy a teljes többszörözött ciklust adatszerkezetbe (tömb) is lehet íratni, ha abból egyes adatok további feldolgozásra kerülnek.
+* Tetszés szerint egyes szakaszt vagy a teljes többszörözött ciklust adatszerkezetbe (tömb) is lehet íratni további feldolgozás céljára.
 * Kiegészítő jelleggel egy soremelést is be lehet illeszteni egy paranccsal, ami által a kimenet jobban formázhatóvá válik.
 
 ## A fő funkciók
