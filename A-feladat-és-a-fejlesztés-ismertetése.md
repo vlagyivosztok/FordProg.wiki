@@ -48,5 +48,5 @@ A tablázat a következő:
 | 22 | b |     |   | ou |   |     |   |   |     |    |    |    |    |     |    |    |    |    |     |    | n  |    | f  |
 | 23 |   |     |   |    |   |     |   |   |     |    |    |    |    |     |    |    |    |    |     |    |    |    |    |
 
-Ahol több jel is van egy mezőben ott nagyon hasonló lefutások történnek. Ezeket a kódban választom szét. A táblázat nagyjából 3x-osára növelésével kiküszöbölhető lenne az összes ütközés.
-Mindkét koordináta az állapotokat jelenti. Az adott állapot sorában a következő parancs betűjét a parancs hatására beálló állapot oszolába írtam.
+Ahol több jel is van egy mezőben ott nagyon hasonló lefutások történnek. Ezeket a kódban választom szét. A táblázat nagyjából 3x-osára növelésével kiküszöbölhető lenne az összes ütközés. Ettől eltekintettem. A vezérlési lefutások így is megfelelően követhetők.  
+A táblázatnak mindkét koordinátája az állapotokat jelenti. Az adott állapot sorában a következő parancs betűjét a parancs hatására beálló állapot oszlopába írtam.
