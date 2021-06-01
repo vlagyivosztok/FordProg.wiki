@@ -5,7 +5,7 @@ A fejlesztés kezdetén körvonalazódtak a következő funkciók.
 * A szöveg hátralevő részében keresés case sensitive, case insensitive kereséssel vagy regex kódokkal.
 * A fenti módon megtalált pozíció relatív eltolásának lehetősége.
 * A kiválasztandó szakaszt egy kezdet és egy vég írja le a fenti módon.
-* Egy csak kezdet alkalmazása (vége nélkü) a szövegben egy pozíció eltolást (üres menetet) jelent, eredmény kiírása nélkül.
+* Egy csak kezdet alkalmazása (vége nélkül) a szövegben egy pozíció eltolást (üres menetet) jelent, eredmény kiírása nélkül.
 * A szakasz keresési eljárását lehet többszörözni darabszámmal vagy végfeltétellel.
 * A megtalált szakaszok a kimenetre kerülnek.
 * A többszörözésen belül több egymás utáni kiválasztás is lehetséges. Ez a két szint létezik. Többszörözés nélküli szekvencia üres menettel és / vagy kiválasztásokkal vagy egy többszöröző keretbe foglalt hasonló szekvencia többszörözve. 
