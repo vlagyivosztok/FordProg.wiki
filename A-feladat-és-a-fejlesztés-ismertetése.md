@@ -17,10 +17,37 @@ A megvalósítás Powershell-ben történt. Itt könnyen megoldható, hogy az ad
 A három fő funkcionális egység a következő.
 * Az átadott parancssztring beolvasása egy adatszerkezetbe és közben alapvető szintaktikai ellenőrzés. Ez az előírt argumentumok meglétét vizsgálja és típusát, ahol lehetséges és / vagy értelmes.
 * A következő egység az adatszerkezetből beparzolja az utasításokat egy másik, a végrehajtást is vezérlő adatszerkezetbe, ahol a vezérlési szerkezet szintjei is le van képezve.
-* A harmadik eljárás a második szakaszban elkészült több szintű adatszerkezetet olvassa be. ennek során kiválogatja a szövegből a parancsokkal definiált szakaszokat és az előírtakat a egyszerű kimenet mellett a parancsban megadott nevű tömbhöz is hozzáadja. 
-
+* A harmadik eljárás a második szakaszban elkészült több szintű adatszerkezetet olvassa be. ennek során kiválogatja a szövegből a parancsokkal definiált szakaszokat és az előírtakat a egyszerű kimenet mellett a parancsban megadott nevű tömbhöz is hozzáadja.   
+### A parancsok a következők:
+* b = szakasz kezdete
+* e = szakasz vége
+* i = case insens. keresés stringre
+* c = case sens. keresés stringre
+* g = keresés regex kóddal
+* r = a találat kezdetének rel. pozíciója az (i|c|g)-ben megadott pozícióhoz képest
+* o = darabszámmal megadott többszörözés kezdete 
+* t = darabszámmal megadott többszörözés darabszáma
+* u = végfeltétellel megadott többszörözés kezdete
+* x = végfeltétellel megadott többszörözés végfeltétele
+* s = a megelőző kinyert tartalom adatszerkezetbe írása
+* n = soremelés beszúrása
+* f = parancsok vége jel  
+Az egyes parancsok argumentumai:
+* b = ''
+* e = ''
+* i = 'string'
+* c = 'string'
+* g = 'string'
+* r = 'int32'
+* o = ''
+* t = 'int32'
+* u = ''
+* x = 'string'
+* s = 'string'
+* n = ''
+* f = ''  
 A lehetséges vezérlési lefutásokat a Fordítóprogramok c. tárgy során elsajátított parzerek alapján egy állapotautomatában leképezett vezérléssel valósítottam meg. Mivel nyelvtan nem állt rendelkezésemre, ezért a táblázatot a lehetséges lefutások alapos átgondolásával és próbálgatással hoztam létre.
-A tablázat a következő:
+### A tablázat a következő:
 |    | 1 | 2   | 3 | 4  | 5 | 6   | 7 | 8 | 9   | 10 | 11 | 12 | 13 | 14  | 15 | 16 | 17 | 18 | 19  | 20 | 21 | 22 | 23 |
 | -- | - | --- | - | -- | - | --- | - | - | --- | -- | -- | -- | -- | --- | -- | -- | -- | -- | --- | -- | -- | -- | -- |
 | 0  | b |     |   | ou |   |     |   |   |     |    |    |    |    |     |    |    |    |    |     |    |    |    |    |
