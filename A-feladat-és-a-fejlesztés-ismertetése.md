@@ -17,7 +17,7 @@ A megvalósítás Powershell-ben történt. Itt könnyen megoldható, hogy az ad
 A három fő funkcionális egység a következő.
 * Az átadott parancssztring beolvasása egy adatszerkezetbe és közben alapvető szintaktikai ellenőrzés. Ez az előírt argumentumok meglétét vizsgálja és típusát, ahol lehetséges és / vagy értelmes.
 * A következő egység az adatszerkezetből beparzolja az utasításokat egy másik, a végrehajtást is vezérlő adatszerkezetbe, ahol a vezérlési szerkezet szintjei is le van képezve.
-* A harmadik eljárás a második szakaszban elkészült több szintű adatszerkezetet olvassa be. ennek során kiválogatja a szövegből a parancsokkal definiált szakaszokat és az előírtakat a egyszerű kimenet mellett a parancsban megadott nevű tömbhöz is hozzáadja.   
+* A harmadik eljárás a második szakaszban elkészült több szintű adatszerkezetet olvassa be. ennek során kiválogatja a szövegből a parancsokkal definiált szakaszokat és az előírtakat az egyszerű kimenet mellett a parancsban megadott nevű tömbhöz is hozzáadja.   
 ### A parancsok:
 * b = szakasz kezdete
 * e = szakasz vége
